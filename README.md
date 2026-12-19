@@ -1,61 +1,37 @@
-# Yogesh Joshi
-👋
+# Hi, I'm Yogesh Joshi 👋
 
-![Profile Banner](https://media.giphy.com/media/Qo2dupDib32rkTY4hX/giphy.gif)
+**Technical Lead at TechArk** in Surat, India. I build AI and automation tools, lead a Python team, and publish open-source MCP packages. 8+ years in software, since 2017.
 
-### Tech Stack
+🌐 **[devyogesh.com](https://devyogesh.com)** · 📄 [Resume](https://devyogesh.com/Yogesh-Joshi-Resume.pdf) · ❓ [FAQ](https://devyogesh.com/faq/)
 
-- *Languages*: 
-![PHP](https://img.shields.io/badge/PHP-777BB4.svg?&style=plastic&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg?&style=plastic&logo=javascript&logoColor=black)
+## What I'm working on
 
+- Agentic AI and automation at TechArk, leading a team of 4–6 developers
+- R&D on converting Figma designs into responsive HTML with AI
+- MCP tools that give AI assistants memory and browser control
 
-- *Frontend*: ![HTML5](https://img.shields.io/badge/-HTML5-%23E44D27?style=plastic&logo=html5&logoColor=ffffff)
-![CSS3](https://img.shields.io/badge/-CSS3-%231572B6?style=plastic&logo=css3)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=plastic&logo=bootstrap&logoColor=white)
-![ReactJS](https://img.shields.io/badge/-ReactJS-grey?style=plastic&logo=react)
-![NextJs](https://img.shields.io/badge/NextJs-000000.svg?&style=plastic&logo=next.js&logoColor=white)
+## Open source
 
-- *Backend*: ![Laravel](https://img.shields.io/badge/Laravel-FF2D20.svg?&style=plastic&logo=laravel&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-21759B.svg?&style=plastic&logo=wordpress&logoColor=white)
-![Codeigniter](https://img.shields.io/badge/Codeigniter-EE4623.svg?&style=plastic&logo=codeigniter&logoColor=white)
-![Shopify](https://img.shields.io/badge/Shopify-7AB55C.svg?&style=plastic&logo=shopify&logoColor=white)
+| Project | What it does |
+|---|---|
+| [aimem](https://github.com/yogesh-joshi-0333/aimem) · [npm](https://www.npmjs.com/package/aimem-mcp) | Local-first, project-scoped MCP memory server for AI coding assistants |
+| [browser-control-mcp](https://github.com/yogesh-joshi-0333/browser-control-mcp) · [npm](https://www.npmjs.com/package/browser-control-mcp-server) | MCP server that gives AI agents full browser control |
+| [Adminer](https://github.com/vrana/adminer) | Contributor to the single-file database management tool |
 
-- *Database*: ![MySQL](https://img.shields.io/badge/MySQL-00000F?style=plastic&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=plastic&logo=postgresql&logoColor=white)
+More about my recent work: [devyogesh.com/#projects](https://devyogesh.com/#projects)
 
+## Tech I work with
 
-- *Cloud*: ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) 
-![Firebase](https://img.shields.io/badge/Firebase-green?style=plastic&logo=Firebase&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white)
-![Heroku](https://img.shields.io/badge/Heroku-%23430098.svg?style=plastic&logo=heroku&logoColor=white)
+**Now:** Python · Agentic AI · LLMs · MCP · Automation  
+**Shipped in production:** Laravel · PHP · Node.js · Vue.js · Next.js · React · MongoDB · MySQL  
+**Earlier:** WordPress · Shopify · CodeIgniter · Drupal
 
-- *DevOps*: Docker, CI/CD
+## Let's connect
 
-
-## What I'm Working On
-
-- 🔭 I’m currently working on building scalable web applications with Laravel and React.
-- 💬 Ask me about anything related to web development.
-
-
-## GitHub Stats
-
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yogesh-joshi-0333&show_icons=true&hide=issues&icon_color=000000&hide_border=true&title_color=5391FE&text_color=555)
-
-
-## Let's Connect
-
-- 🌐 (https://devyogesh.com)
-- <img alt="whatsapp Logo" src="https://devyogesh.com/public/asset/svg/whatsapp.svg" height="20" /> (https://wa.me/+918320955050)
-- <img alt="instagram Logo" src="https://devyogesh.com/public/asset/svg/instagram.svg" height="20" /> (https://www.instagram.com/yogesh_joshi_0333/)
-- <img alt="twitter Logo" src="https://devyogesh.com/public/asset/svg/twitter.svg" height="20" /> (https://twitter.com/joshiyogesh0333)
-- <img alt="linkedin Logo" src="https://devyogesh.com/public/asset/svg/linkedin.svg" height="20" /> (https://www.linkedin.com/in/yogesh-joshi-web-developer/)
-- <img alt="gmail Logo" src="https://devyogesh.com/public/asset/svg/gmail.svg" height="20" /> (mailto:joshiyogesh0333@gmail.com)
-- <img alt="upwork Logo" src="https://devyogesh.com/public/asset/svg/upwork.svg" height="20" /> (https://www.upwork.com/freelancers/joshiyogesh0333)
-
-
-## Happy Coding!
-
-See you in the code verse! 😄
+- 🌐 [devyogesh.com](https://devyogesh.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/yogeshkumar-joshi/)
+- 📦 [npm](https://www.npmjs.com/~yogesh-joshi)
+- ✉️ [joshiyogesh0333@gmail.com](mailto:joshiyogesh0333@gmail.com)
+- 💬 [WhatsApp](https://wa.me/+918320955050)
+- 📷 [Instagram](https://www.instagram.com/yogesh_joshi_0333/)
+- 🧑‍💻 [Upwork](https://www.upwork.com/freelancers/joshiyogesh0333)
